@@ -1,0 +1,15 @@
+{
+  "name": "ink-alley",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A third-person comic-book street brawler on Canvas 2D: one street, two moves, two waves. A small base to build on. No dependencies, no network.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "serve": "node bin/serve.js"
+  }
+}
